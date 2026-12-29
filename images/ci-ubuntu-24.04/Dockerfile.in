@@ -79,7 +79,7 @@ ARG PWSH_SHA256=81a5a944702b116ea74c88b01ba5f1f46b1cd7c42c36d85e1bae90de1230b4d1
 # Vendor apt repositories: exact package versions; apt checks the signatures.
 ARG AZURE_CLI_VERSION=2.92.0-1~noble
 ARG GCLOUD_VERSION=593.0.0-0
-ARG FIREFOX_VERSION=160.0~build1
+ARG FIREFOX_VERSION=162.0.2~build1
 # Browser drivers. ChromeDriver follows the base image's Chrome version.
 ARG GECKODRIVER_VERSION=0.37.1
 ARG GECKODRIVER_SHA256=e815130ea95983e162ae91843b48d3a3ce991735635fce83a647afde21e09f7e

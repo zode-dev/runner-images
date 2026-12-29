@@ -106,7 +106,9 @@ fi
 jq -n --slurpfile gh "$GITHUB_FILE" --slurpfile z "$MANIFEST_FILE" --slurpfile pol "$work/policy.json" \
   --arg ghtag "$GITHUB_TAG" --arg zver "$ZODE_VERSION" --arg line "$LINE" '
   def key: ascii_downcase | gsub("[^a-z0-9+#]"; "");
-  def kids: (.Children // []) | if type == "array" then . else [.] end;
+  # GitHub writes a list of one as the bare value.
+  def list: if type == "array" then . else [.] end;
+  def kids: (.Children // []) | list;
   def num: (tostring | [scan("[0-9]+(?:\\.[0-9]+)+")] | first) // tostring;
   def majmin: num | split(".") | .[0:2] | join(".");
 
@@ -122,14 +124,14 @@ jq -n --slurpfile gh "$GITHUB_FILE" --slurpfile z "$MANIFEST_FILE" --slurpfile p
        name: (.ToolName | sub(":$"; "")), version: (.Version | tostring)}
     elif .NodeType == "ToolVersionsListNode" then
       {area: (if sec == "Cached Tools" then "cached" else "tool" end), section: sec,
-       name: .ToolName, version: (.Versions | join(", ")), versions: .Versions}
+       name: .ToolName, version: (.Versions | list | join(", ")), versions: (.Versions | list)}
     elif .NodeType == "TableNode" then
       (.Headers | split("|")) as $h
       | if sec == "Java" then
-          {area: "tool", section: "Java", name: "Java", version: ([.Rows[] | split("|")[0]] | join(", "))},
-          (.Rows[] | split("|") | {area: "env", section: "Java", name: .[1], version: "(a JDK path)"})
+          {area: "tool", section: "Java", name: "Java", version: ([(.Rows | list)[] | split("|")[0]] | join(", "))},
+          ((.Rows | list)[] | split("|") | {area: "env", section: "Java", name: .[1], version: "(a JDK path)"})
         else
-          .Rows[] | split("|") as $r
+          (.Rows | list)[] | split("|") as $r
           | if sec == "Installed apt packages" then {area: "apt", section: sec, name: $r[0], version: $r[1]}
             elif $h[0] == "Name" and $h[1] == "Value" then {area: "env", section: sec, name: $r[0], version: $r[1]}
             else {area: "tool", section: sec,
