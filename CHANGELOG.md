@@ -14,7 +14,7 @@ Changes to the lines, newest first. Each release's full software list is in
   and workflows. Tool cache: Python 3.11, 3.14 and 3.15, Go 1.24.13, 1.25.14
   and 1.26.11 (1.24 is `go` on PATH, `GOROOT_*_X64` set), Temurin 8, 11 and 25
   (`JAVA_HOME_*_X64`). Maven 3.10.0, Gradle 9.9.1, Ant, PowerShell 7.6.10,
-  Azure CLI 2.92.0, Google Cloud CLI 593.0.0, Firefox 160.0, ChromeDriver
+  Azure CLI 2.92.0, Google Cloud CLI 593.0.0, Firefox 162.0.2, ChromeDriver
   (matching Chrome), geckodriver 0.37.1, Selenium server 4.52.0, kind 0.33.0,
   Bazelisk 1.28.1 (`bazel`), AWS Session Manager plugin, yamllint, Ansible,
   rustup with stable, Clang, gfortran, Ruby, Podman, Buildah, Skopeo, MySQL
