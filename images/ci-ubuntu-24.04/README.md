@@ -1,6 +1,6 @@
 # ci-ubuntu-24.04
 
-Use it with `zode/ci-ubuntu-24.04`. Version 20261120.36, published 2026-11-20 from commit [54c7d84](https://github.com/zode-dev/runner-images/tree/54c7d84b034e92f6809cca5f737e222970cfe8bc/images/ci-ubuntu-24.04).
+Use it with `zode/ci-ubuntu-24.04`. Version 20261229.42, published 2026-12-29 from commit [f476854](https://github.com/zode-dev/runner-images/tree/f476854747b6ab227ddfe996888c8f1738b16b0b/images/ci-ubuntu-24.04).
 Sizes: 2x4, 4x8, 8x16, 16x32.
 
 Operating system: Ubuntu 24.04.5 LTS.
@@ -36,9 +36,9 @@ Written by the publish workflow from the software report in the image
 | PowerShell | 7.6.10 |
 | Python | 3.12.3 |
 | Ruby | 3.2.3 |
-| Rust | 1.100.0 |
-| Rustdoc | 1.100.0 |
-| Rustfmt | 1.11.0 |
+| Rust | 1.101.0 |
+| Rustdoc | 1.101.0 |
+| Rustfmt | 1.12.0 |
 
 ### Package managers
 
@@ -51,7 +51,7 @@ Written by the publish workflow from the software report in the image
 | pip | 24.0 |
 | pipx | 1.4.3 |
 | RubyGems | 3.4.20 |
-| Cargo | 1.100.0 |
+| Cargo | 1.101.0 |
 | Rustup | 1.29.3 |
 
 ### Build tools
@@ -101,7 +101,7 @@ Written by the publish workflow from the software report in the image
 | jq | 1.7 |
 | yq | 4.54.3 |
 | zstd | 1.5.5 |
-| rsync | 3.2.7 |
+| rsync | 3.2.8 |
 | OpenSSH | 9.6 |
 | OpenSSL | 3.0.13 |
 | curl | 8.5.0 |
@@ -109,7 +109,7 @@ Written by the publish workflow from the software report in the image
 | MediaInfo | 24.01 |
 | ShellCheck | 0.9.0 |
 | yamllint | 1.38.0 |
-| Ansible | 2.21.6 |
+| Ansible | 3.12 |
 | Sphinx Open Source Search Server | 2.2.11 |
 | Haveged | 1.9.14 |
 
@@ -117,7 +117,7 @@ Written by the publish workflow from the software report in the image
 
 | Name | Version |
 | --- | --- |
-| PostgreSQL | 16.15, stopped |
+| PostgreSQL | 16.16, stopped |
 | MySQL | 8.0.46, stopped |
 | Redis | 7.0.15, stopped |
 | SQLite | 3.45.1 |
@@ -128,7 +128,7 @@ Written by the publish workflow from the software report in the image
 | --- | --- |
 | Google Chrome | 157.0.8103.38 |
 | ChromeDriver | 157.0.8103.38 |
-| Mozilla Firefox | 160.0 |
+| Mozilla Firefox | 162.0.2 |
 | Geckodriver | 0.37.1 |
 | Selenium server | 4.52.0 |
 | Playwright | 1.65.0 |
@@ -150,16 +150,16 @@ Written by the publish workflow from the software report in the image
 | aria2 | 1.37.0+debian-1build3 |
 | autoconf | 2.71-3 |
 | automake | 1:1.16.5-1.3ubuntu1 |
-| binutils | 2.42-4ubuntu2.10 |
+| binutils | 2.42-4ubuntu2.12 |
 | bison | 2:3.8.2+dfsg-1ubuntu0.24.04.1 |
 | brotli | 1.1.0-2ubuntu0.1 |
 | bzip2 | 1.0.8-5.1ubuntu0.1 |
 | coreutils | 9.4-3ubuntu6.3 |
-| curl | 8.5.0-2ubuntu10.16 |
-| dbus | 1.14.10-4ubuntu4.1 |
+| curl | 8.5.0-2ubuntu10.18 |
+| dbus | 1.14.10-4ubuntu4.2 |
 | dnsutils | 1:9.18.39-0ubuntu0.24.04.9 |
-| dpkg | 1.22.6ubuntu6.6 |
-| dpkg-dev | 1.22.6ubuntu6.6 |
+| dpkg | 1.22.6ubuntu6.7 |
+| dpkg-dev | 1.22.6ubuntu6.7 |
 | fakeroot | 1.33-1 |
 | file | 1:5.45-3build1 |
 | findutils | 4.9.0-5build1 |
@@ -168,18 +168,18 @@ Written by the publish workflow from the software report in the image
 | ftp | 20230507-2build3 |
 | g++ | 4:13.2.0-7ubuntu1 |
 | gcc | 4:13.2.0-7ubuntu1 |
-| gnupg2 | 2.4.4-2ubuntu17.6 |
+| gnupg2 | 2.4.4-2ubuntu17.7 |
 | haveged | 1.9.14-1ubuntu2 |
 | iproute2 | 6.1.0-1ubuntu6.4 |
 | iputils-ping | 3:20240117-1ubuntu0.1 |
-| jq | 1.7.1-3ubuntu0.24.04.2 |
-| libicu-dev | 74.2-1ubuntu3.1 |
+| jq | 1.7.1-3ubuntu0.24.04.4 |
+| libicu-dev | 74.2-1ubuntu3.3 |
 | libnss3-tools | 2:3.98-1ubuntu0.3 |
-| libsqlite3-dev | 3.45.1-1ubuntu2.9 |
-| libssl-dev | 3.0.13-0ubuntu3.16 |
+| libsqlite3-dev | 3.45.1-1ubuntu2.12 |
+| libssl-dev | 3.0.13-0ubuntu3.18 |
 | libtool | 2.4.7-7build1 |
 | libyaml-dev | 0.2.5-1build1 |
-| locales | 2.39-0ubuntu8.12 |
+| locales | 2.39-0ubuntu8.14 |
 | lz4 | 1.9.4-1build1.1 |
 | m4 | 1.4.19-4build1 |
 | make | 4.3-4.1build2 |
@@ -197,28 +197,28 @@ Written by the publish workflow from the software report in the image
 | pollinate | 4.33-3.1ubuntu1.3 |
 | python-is-python3 | 3.11.4-1 |
 | rpm | 4.18.2+dfsg-2.1build2 |
-| rsync | 3.2.7-1ubuntu1.5 |
+| rsync | 3.2.8-0ubuntu0.24.04.2 |
 | shellcheck | 0.9.0-1 |
 | sphinxsearch | 2.2.11-8build1 |
-| sqlite3 | 3.45.1-1ubuntu2.9 |
+| sqlite3 | 3.45.1-1ubuntu2.12 |
 | ssh | 1:9.6p1-3ubuntu13.20 |
 | sshpass | 1.09-1 |
-| sudo | 1.9.15p5-3ubuntu5.24.04.4 |
+| sudo | 1.9.15p5-3ubuntu5.24.04.6 |
 | swig | 4.2.0-2ubuntu1 |
 | systemd-coredump | 255.4-1ubuntu8.19 |
-| tar | 1.35+dfsg-3ubuntu0.4 |
+| tar | 1.35+dfsg-3ubuntu0.5 |
 | telnet | 0.17+2.5-3ubuntu4.2 |
 | texinfo | 7.1-3build2 |
 | time | 1.9-0.2build1 |
 | tk | 8.6.14build1 |
 | tree | 2.1.1-2ubuntu3.24.04.2 |
-| tzdata | 2026e-0ubuntu0.24.04.1 |
+| tzdata | 2026f-0ubuntu0.24.04.1 |
 | unzip | 6.0-28ubuntu4.1 |
 | upx | 4.2.2-3 |
-| wget | 1.21.4-1ubuntu4.5 |
+| wget | 1.21.4-1ubuntu4.6 |
 | xvfb | 2:21.1.12-1ubuntu1.9 |
 | xz-utils | 5.6.1+really5.4.5-1ubuntu0.4 |
-| zip | 3.0-13ubuntu0.2 |
+| zip | 3.0-13ubuntu0.3 |
 | zsync | 0.6.2-5build1 |
 
 ### Android
@@ -247,7 +247,7 @@ Written by the publish workflow from the software report in the image
 | `CHROME_PATH` | `/usr/bin/google-chrome` |
 | `RUSTUP_HOME` | `/home/runner/.rustup` |
 | `ANDROID_HOME` | `/usr/local/lib/android/sdk` |
-| `ImageVersion` | `20261120.36` |
+| `ImageVersion` | `20261229.42` |
 | `GECKOWEBDRIVER` | `/usr/local/share/gecko_driver` |
 | `CHROMEWEBDRIVER` | `/usr/local/share/chromedriver-linux64` |
 | `GOROOT_1_24_X64` | `/opt/hostedtoolcache/go/1.24.13/x64` |
